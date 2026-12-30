@@ -16,7 +16,7 @@ Data cleaning and exploratory inspection of a synthetic retail transaction datas
 5. **Datetime Conversion:** Cast the transaction date column to a pandas datetime type (`pd.to_datetime()`) for time-based analysis.
 
 
-## 2. Exploratory Data Analysis (`notebooks/02_eda_transactions.ipynb`)
+## 2. Exploratory Data Analysis
 * **Time & Category Trends:** Examines monthly orders and revenue alongside category revenue versus order volume.
 * **Channels, Payments & Basket Size:** Reviews payment method preferences across channels and transaction quantity distributions across units 1–10.
 * **Customer Value:** Compares order volume against revenue and highlights top 5 customers by total spend and order count.
